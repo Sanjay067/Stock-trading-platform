@@ -19,7 +19,7 @@ Stock-trading-platform/
 
 ## ✨ Features
 
-### 1. ⚡ Zerodha Kite Web Trading App (`dashboard/`) - `http://localhost:3000`
+### 1. ⚡ Zerodha Kite Web Trading App (`dashboard/`) 
 - **Real-time Live Tickers**: Live streaming price quotes and point changes for **NIFTY 50** & **SENSEX** in top header.
 - **Interactive Multi-Watchlists**:
   - Switch seamlessly between Watchlists 1 through 5.
@@ -40,7 +40,7 @@ Stock-trading-platform/
   - Order price types: **Market** or **Limit**.
   - Auto-margin calculator based on current price and quantity.
 
-### 2. 🌐 Zerodha Marketing & Landing Website (`frontend/`) - `http://localhost:3001`
+### 2. 🌐 Zerodha Marketing & Landing Website (`frontend/`) 
 - Modern, clean landing page matching Zerodha's brand identity.
 - **Navigation Bar**: Logo, navigation links, and direct **Launch Kite App** CTA.
 - **Hero Banner**: High-impact visuals, tagline ("Invest in everything"), and client trust statistics.
@@ -48,7 +48,7 @@ Stock-trading-platform/
 - **Pricing Model**: Highlights ₹0 brokerage for equity delivery & direct mutual funds, ₹20 flat rate for Intraday & F&O.
 - **Support & Help Center**: Topic search bar, FAQ categories, and Demat account onboarding links.
 
-### 3. ⚙️ Backend REST API Engine (`backend/`) - `http://localhost:3002`
+### 3. ⚙️ Backend REST API Engine (`backend/`) 
 - **Live Stock Simulation**: Background ticker engine generating realistic price fluctuations every 3 seconds across master instruments.
 - **REST Endpoints**:
   - `GET /api/user/profile`: Client profile & margin info.
